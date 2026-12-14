@@ -11,7 +11,7 @@
 
 | Check | Passed? | What I read |
 |---|---|---|
-| Git and GitHub | Partial | Fork (origin), Panaversity upstream, main branch sync and GitHub Desktop. Commit, tag and push pending. |
+| Git and GitHub | Passed | Fork (origin), Panaversity upstream, main branch sync, GitHub Desktop, commit, tag and push to origin. |
 | Terminal | Passed | Node, npm, Git, Wrangler and environment variables |
 | TypeScript | Passed | Zod validation, async/await, fetch and error handling |
 | HTTP and JSON | Passed | HTTP 200, JSON content-type, default_branch and HTTP 404 |
