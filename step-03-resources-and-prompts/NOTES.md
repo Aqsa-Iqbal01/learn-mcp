@@ -54,6 +54,12 @@ MCP prompts are message templates. While they are still part of the specificatio
 - **ChatGPT:** Check the "Prompts" section of the custom plugin/server settings.
 - **MCP Inspector:** Check the **Prompts** tab. You can select the prompt and provide arguments (like `tag`) to see the generated messages.
 
+## Practice answers
+
+Not graded — solve them yourself first, then keep them here for revision:
+
+`Practice: (yahan apne answers likho, maslan: 1 B, 2 D, 3 A, …)`
+
 ## Reflection
 
 - **What I learned:** I learned the difference between the three MCP primitives: tools (model-controlled), resources (app/user-controlled), and prompts (user-selected templates). I also learned how to use resource templates (`note://{id}`) to handle dynamic data without listing thousands of items.
