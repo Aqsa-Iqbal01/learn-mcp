@@ -58,7 +58,7 @@ MCP prompts are message templates. While they are still part of the specificatio
 
 Not graded — solve them yourself first, then keep them here for revision:
 
-`Practice: (yahan apne answers likho, maslan: 1 B, 2 D, 3 A, …)`
+`Practice: 1 D, 2 A, 3 B, 4 C, 5 D, 6 A, 7 B, 8 C, 9 D, 10 B, 11 C, 12 B, 13 A, 14 D, 15 A`
 
 ## Reflection
 
