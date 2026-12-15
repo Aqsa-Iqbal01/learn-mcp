@@ -54,7 +54,7 @@ The first deploy of this step created its own KV namespace (`cf kv namespaces cr
 
 Not graded — solve them yourself first, then keep them here for revision:
 
-`Practice: (yahan apne answers likho, maslan: 1 B, 2 D, 3 A, …)`
+`Practice: 1 B, 2 A, 3 C, 4 D, 5 A, 6 B, 7 D, 8 A, 9 C, 10 D, 11 A, 12 C, 13 D, 14 C, 15 B`
 
 ## Reflection
 
